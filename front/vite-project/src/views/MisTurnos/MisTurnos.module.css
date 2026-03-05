@@ -1,0 +1,71 @@
+.contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  background-color: #121212; /* Fondo oscuro como tu VS Code */
+}
+
+.tarjeta {
+  background-color: #1e1e1e;
+  border-radius: 20px;
+  padding: 30px;
+  width: 320px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  border: 1px solid #333;
+  color: white;
+  text-align: center;
+}
+
+.titulo {
+  color: #61dafb; /* Azul React */
+  margin-bottom: 5px;
+  font-size: 1.8rem;
+}
+
+.subtitulo {
+  color: #888;
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+.seccionPrincipal {
+  margin-bottom: 30px;
+}
+
+.grado {
+  font-size: 3.5rem;
+  font-weight: bold;
+  display: block;
+}
+
+.sensacion {
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+.gridDetalles {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Crea dos columnas iguales */
+  gap: 15px;
+  border-top: 1px solid #333;
+  padding-top: 20px;
+}
+
+.itemDetalle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.etiqueta {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.valor {
+  font-size: 1rem;
+  font-weight: bold;
+}

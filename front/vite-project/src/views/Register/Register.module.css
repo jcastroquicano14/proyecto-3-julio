@@ -1,0 +1,45 @@
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 100%;
+  margin: auto;
+  
+  z-index: 1;
+}
+
+.formTitle {
+  font-size: 1.5em;
+  margin-bottom: 20px;
+  color: #22577a;
+  text-transform: uppercase;
+}
+
+.formGroup {
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.formLabel {
+  font-size: 1rem;
+  color: #22577a;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.formInput {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  /* El código en la imagen se corta aquí, 
+     pero sigue la estructura estándar: */
+  box-sizing: border-box; 
+  
+}

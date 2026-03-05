@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  user-select: none;
+}
+
+body {
+  background-color: #c7f9cc;
+  font-family: "Roboto", sans-serif;
+  height: 100vh;
+}
+
+main {
+  position: relative; /* Necesario para el posicionamiento del pseudo-elemento */
+  background-color: #c7f9cc; /* Color de fondo */
+  font-family: "Roboto", sans-serif;
+  height: 93vh;
+  overflow: hidden;
+}
+
+main::before {
+  content: "";
+  position: absolute; /* Posicionarlo sobre el contenedor */
+  top: 100px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url("../src/assets/img/medic1.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  filter: blur(4px);
+  opacity: 0.7;
+  z-index: 1;
+}
+
+header {
+  width: 100%;
+  height: 70px; /* Fija el alto de la cabecera */
+  background-color: #22577a; /* El color azul oscuro de la imagen */
+  display: flex;
+  align-items: center; /* Centra el texto "LOGO" verticalmente */
+  padding: 0 40px; /* Da un espacio de 40px a la izquierda para que el texto no pegue al borde */
+  box-sizing: border-box; /* Asegura que el padding no haga que la barra se salga de la pantalla */
+  
+  /* Opcional: Si quieres que la barra se quede pegada arriba cuando bajes con el scroll */
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}

@@ -1,0 +1,93 @@
+{
+  "info": {
+    "_postman_id": "b0b02b80-3f48-41e4-8cad-50441f07ae45",
+    "name": "New Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Users",
+      "item": [
+        {
+          "name": "/users/:id",
+          "id": "890c5519-f91d-4704-8c82-097d5302bf22",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "/users/register",
+          "id": "5435ee2b-b3d4-48d9-8457-f3a7d7c0f224",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "/users/login",
+          "id": "ade04bed-fafa-4f1d-b360-e9261cb627f9",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "e7a66460-c220-449b-a284-31a7acd76647"
+    },
+    {
+      "name": "Appointments",
+      "item": [
+        {
+          "name": "appointments/:id",
+          "id": "8df40ee0-02c9-483d-8c9b-5f790b2b1041",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "appointments/schedule",
+          "id": "2672ceb9-f862-4d2a-ad0d-466ac42b9f8d",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "appointments/cancel/:id",
+          "id": "5f6bbe84-59f9-4c44-a2f3-71840775eedd",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "8ae06ffc-f7c9-4a61-9c07-c5a460df9dc0"
+    }
+  ]
+}
